@@ -737,7 +737,7 @@ function detail(kind, id, subId) {
     }
     if (item.subprojects && !parent) {
       labels.push(item.subprojectsLabel || "Partes del trabajo");
-      sections.push(`<div class="sub-grid">${item.subprojects.map(sub => `<a class="sub-card" href="#/${kind}/${item.id}/${sub.id}"><div class="sub-image"><img src="${sub.image}" alt="Imagen de ${sub.title}" /></div><span class="eyebrow">${sub.theme}</span><h3>${sub.title}</h3><p>${sub.excerpt}</p><span class="text-link">Ver parte ${sub.number} →</span></a>`).join("")}</div>`);
+      sections.push(`<div class="sub-grid">${item.subprojects.map(sub => `<a class="sub-card" href="#/${kind}/${item.id}/${sub.id}"><div class="sub-image"><img src="${sub.image}" alt="Imagen de ${sub.title}" /></div><span class="eyebrow">${sub.theme}</span><h3>${sub.title}</h3><p>${sub.excerpt}</p></a>`).join("")}</div>`);
     }
     if (item.video) {
       labels.push(item.videoLabel || "Evidencias");
