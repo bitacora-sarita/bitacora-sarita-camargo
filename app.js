@@ -360,7 +360,81 @@ const content = {
     }
   ],
   trabajos: [
-    { id: "trabajo-final-guia", number: "01", title: "[Nombre del trabajo final]", theme: "[Tema del proyecto]", image: ASSETS.studio }
+    {
+      id: "trabajo-01",
+      number: "01",
+      title: "El Genius Loci (Espíritu del Lugar)",
+      theme: "Jardín Botánico de la Universidad del Tolima",
+      image: "assets/trabajo-01-genius-loci-4x3.jpg",
+      heroImage: "assets/trabajo-01-genius-loci-16x9.jpg",
+      excerpt: "Visita a un lugar de la Universidad y ejercicio de observación sobre su espíritu: el Jardín Botánico de la Universidad del Tolima.",
+      sections: [
+        ["Objetivo", [
+          "Realizar una visita a un lugar de la Universidad y realizar un ejercicio de observación."
+        ]],
+        ["Preguntas orientadoras", [
+          { list: [
+            "¿Qué hace único o especial a este lugar?",
+            "¿Qué sensaciones transmite?",
+            "¿Qué sonidos, olores, colores y texturas predominan?",
+            "¿Cómo se comportan las personas en él?",
+            "¿Qué elementos naturales o construidos contribuyen a su identidad?"
+          ] }
+        ]],
+        ["Entregable", [
+          { list: [
+            "Fotografías.",
+            "Dibujos realizados a mano.",
+            "Identificación del espacio: qué elementos naturales y construidos tiene, cómo es la ventilación, la iluminación natural y artificial, la relación de las personas en el lugar y los recorridos.",
+            "Párrafo de reflexión personal (100 palabras)."
+          ] }
+        ]],
+        ["Identificación del espacio", [
+          "Lugar: Jardín Botánico de la Universidad del Tolima.",
+          "El lugar observado corresponde al Jardín Botánico de la Universidad del Tolima. Es un espacio que integra la arquitectura con la naturaleza, caracterizado por la presencia de árboles, plantas y un edificio de varios niveles. Su diseño combina materiales naturales y elementos modernos, creando un ambiente agradable para la comunidad universitaria."
+        ]],
+        ["Elementos naturales y construidos", [
+          { title: "Elementos naturales", list: [
+            "Árboles de gran altura.",
+            "Vegetación abundante.",
+            "Plantas trepadoras en algunas fachadas.",
+            "Luz natural filtrada por las hojas."
+          ] },
+          { title: "Elementos construidos", list: [
+            "Edificio de dos niveles.",
+            "Grandes ventanales.",
+            "Estructuras de madera.",
+            "Muros revestidos en piedra.",
+            "Espacio cubierto en el primer nivel.",
+            "Senderos y zonas de circulación peatonal."
+          ] }
+        ]],
+        ["Iluminación y ventilación", [
+          "La iluminación natural es importante en este espacio, ya que los grandes ventanales permiten el ingreso de luz al interior del edificio. Los árboles generan sombras y contrastes que hacen más agradable el ambiente.",
+          "La ventilación se favorece por los espacios parcialmente abiertos y la presencia de vegetación, que proporciona sombra y frescura. El área cubierta permite que las personas permanezcan protegidas del sol y disfruten del entorno."
+        ]],
+        ["Colores y texturas", [
+          "En el lugar predominan los tonos verdes de la vegetación, el café rojizo de las estructuras de madera, los tonos beige de la piedra y el gris del pavimento.",
+          "Se encuentran diferentes texturas, como la rugosidad de la piedra, la superficie lisa del vidrio, la madera y las hojas de las plantas. La combinación de estos materiales genera un contraste entre lo natural y lo construido."
+        ]],
+        ["Recorridos y relación con las personas", [
+          "El espacio permite la circulación y permanencia de estudiantes. El área cubierta funciona como un lugar de encuentro, descanso y conversación. Los senderos conectan el edificio con las zonas exteriores y permiten recorrer el entorno.",
+          "Las personas utilizan este lugar para compartir, descansar y relacionarse con la naturaleza, convirtiéndolo en un espacio importante dentro de la universidad."
+        ]],
+        ["Sensaciones que transmite", [
+          "El lugar transmite tranquilidad, frescura y conexión con la naturaleza. La vegetación genera una sensación de protección y privacidad, mientras que la arquitectura aporta una imagen moderna. La combinación de espacios abiertos y cubiertos permite que las personas se relacionen con el entorno de manera cómoda y natural."
+        ]],
+        ["Reflexión personal", [
+          "Al observar este lugar, me llamó la atención la forma en que la arquitectura se integra con la naturaleza. La presencia de árboles, plantas y materiales como la madera y la piedra crea un ambiente tranquilo y agradable. Me transmite una sensación de frescura y descanso, especialmente por las sombras que generan los árboles. También me parece interesante cómo los espacios cubiertos permiten que las personas se reúnan y compartan sin estar completamente expuestas al sol. Considero que este lugar es especial porque no solo cumple una función arquitectónica, sino que también permite una conexión con la naturaleza dentro de la universidad."
+        ]],
+        ["Dibujos a mano", [
+          { gallery: [1, 2, 3].map(n => [`assets/trabajo-01-genius-loci-dibujo-0${n}.jpg`, `Dibujo ${n}`]) }
+        ]],
+        ["Fotografías", [
+          { gallery: [1, 2, 3].map(n => [`assets/trabajo-01-genius-loci-fotografia-0${n}.jpg`, `Fotografía ${n}`]) }
+        ]]
+      ]
+    }
   ]
 };
 
@@ -469,12 +543,20 @@ function exercises() {
 
 function finals() {
   return `<article class="page">${pageHead("03 / 04", "Trabajos finales", "Proyectos que reúnen el proceso completo: desde el planteamiento inicial y las decisiones de diseño hasta el resultado y la reflexión final.")}
-    <section class="finals">${content.trabajos.map(item => `<article class="project-card"><div class="project-image"><img src="${item.image}" alt="Espacio visual para ${item.title}" /></div><div class="project-copy"><div><span class="index-no">Proyecto ${item.number}</span><h2>${item.title}</h2><p class="eyebrow">${item.theme}</p></div><div><p>Incluye una introducción breve al proyecto y deja que la página individual muestre el proceso con mayor profundidad.</p><a class="arrow-link" href="#/trabajos/${item.id}">Abrir proyecto ${arrow}</a></div></div></article>`).join("")}</section>
+    <section class="finals">${content.trabajos.map(item => `<article class="project-card"><div class="project-image"><img src="${item.image}" alt="Imagen principal de ${item.title}" /></div><div class="project-copy"><div><span class="index-no">Proyecto ${item.number}${item.date ? ` · ${item.date}` : ""}</span><h2>${item.title}</h2>${item.theme ? `<p class="eyebrow">${item.theme}</p>` : ""}</div><div>${item.excerpt ? `<p>${item.excerpt}</p>` : ""}<a class="arrow-link" href="#/trabajos/${item.id}">Abrir proyecto ${arrow}</a></div></div></article>`).join("")}</section>
   </article>`;
 }
 
 function about() {
   return `<article class="page about"><div class="about-grid"><div class="portrait"><img src="${ASSETS.portrait}" alt="Retrato de Sarita Camargo Prado" width="896" height="1195" /></div><div class="about-copy"><span class="eyebrow">04 / 04 · Sobre mí</span><h1>Sarita Camargo Prado</h1><p class="lead">Soy estudiante de Arquitectura de primer semestre en la Universidad Tolima. Esta bitácora acompaña mi acercamiento a la teoría y la historia de la disciplina.</p><div class="about-facts"><div><span>Programa</span>Arquitectura</div><div><span>Materia</span>Teoría e Historia de la Arquitectura</div><div><span>Universidad</span>Universidad Tolima</div><div><span>Semestre / Grupo</span>Semestre 1 · Grupo 02</div></div></div></div></article>`;
+}
+
+// Un bloque de un apartado puede ser un párrafo (texto), una lista ({ title, list }) o una galería ({ gallery }).
+function renderBlock(block) {
+  if (typeof block === "string") return `<p>${block}</p>`;
+  if (block.list) return `${block.title ? `<h3 class="detail-subtitle">${block.title}</h3>` : ""}<ul class="detail-list">${block.list.map(entry => `<li>${entry}</li>`).join("")}</ul>`;
+  if (block.gallery) return `<div class="process-grid process-grid--gallery">${block.gallery.map(([image, caption]) => `<figure><img src="${image}" alt="${caption}"/><figcaption>${caption}</figcaption></figure>`).join("")}</div>`;
+  return "";
 }
 
 function detail(kind, id) {
@@ -498,7 +580,7 @@ function detail(kind, id) {
       labels.push(item.supportLabel || "Imagen de apoyo");
       sections.push(item.support.map(([image, caption]) => `<figure class="support-figure"><img src="${image}" alt="${caption}"/><figcaption>${caption}</figcaption></figure>`).join(""));
     }
-  } else if (kind === "ejercicios" && (item.objective || item.sections)) {
+  } else if ((kind === "ejercicios" || kind === "trabajos") && (item.objective || item.sections)) {
     labels = [];
     sections = [];
     if (item.objective) {
@@ -520,7 +602,7 @@ function detail(kind, id) {
     if (item.sections) {
       item.sections.forEach(([label, paragraphs]) => {
         labels.push(label);
-        sections.push(`<div class="detail-copy">${paragraphs.map(paragraph => `<p>${paragraph}</p>`).join("")}</div>`);
+        sections.push(`<div class="detail-copy">${paragraphs.map(renderBlock).join("")}</div>`);
       });
     }
     if (item.video) {
@@ -536,7 +618,7 @@ function detail(kind, id) {
     sections = labels.map(label => `${placeholder(`Completa este apartado con tu contenido de “${label.toLowerCase()}”.`) }${label === "Proceso" ? `<div class="process-grid"><figure><img src="${ASSETS.studio}" alt="Espacio para una imagen del proceso"/><figcaption>[Pie de foto del proceso]</figcaption></figure><figure><div class="empty-card">+ Agrega otra fotografía, dibujo o composición</div><figcaption>[Pie de foto]</figcaption></figure></div>` : ""}`);
   }
 
-  return `<article class="page detail"><a class="back" href="#/${kind}">← Volver a ${backLabel}</a><header class="detail-head"><h1 class="detail-title">${item.title}</h1><div class="detail-meta"><span class="eyebrow">${meta}</span><p>${item.date || "[Fecha de entrega]"}</p></div></header><div class="detail-hero${item.imageFit === "contain" ? " image-frame--complete" : ""}"><img src="${item.heroImage || item.image}" alt="Imagen principal de ${item.title}" /></div><div class="detail-body"><nav aria-label="Contenido de esta entrada">${labels.map((label, i) => `<a href="#section-${i}">${String(i+1).padStart(2,"0")} — ${label}</a>`).join("")}</nav><div>${labels.map((label, i) => `<section id="section-${i}" class="detail-section"><h2>${label}</h2>${sections[i]}</section>`).join("")}</div></div></article>`;
+  return `<article class="page detail"><a class="back" href="#/${kind}">← Volver a ${backLabel}</a><header class="detail-head"><h1 class="detail-title">${item.title}</h1><div class="detail-meta"><span class="eyebrow">${meta}</span>${item.date ? `<p>${item.date}</p>` : ""}</div></header><div class="detail-hero${item.imageFit === "contain" ? " image-frame--complete" : ""}"><img src="${item.heroImage || item.image}" alt="Imagen principal de ${item.title}" /></div><div class="detail-body"><nav aria-label="Contenido de esta entrada">${labels.map((label, i) => `<a href="#section-${i}">${String(i+1).padStart(2,"0")} — ${label}</a>`).join("")}</nav><div>${labels.map((label, i) => `<section id="section-${i}" class="detail-section"><h2>${label}</h2>${sections[i]}</section>`).join("")}</div></div></article>`;
 }
 
 function notFound() {

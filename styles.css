@@ -134,6 +134,10 @@ body.image-viewer-open { overflow: hidden; }
 .detail-section h2 { font: 400 clamp(2.5rem, 5vw, 5rem)/1 var(--serif); margin: 0 0 1.5rem; }
 .detail-section > p, .detail-copy p { max-width: 70ch; font-size: 1.05rem; line-height: 1.75; }
 .detail-copy p + p { margin-top: 1.5rem; }
+.detail-copy > * + * { margin-top: 1.5rem; }
+.detail-subtitle { margin: 0 0 .25rem; font-size: .78rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+.detail-copy .process-grid { margin-top: 0; }
+.detail-copy > * + .detail-subtitle { margin-top: 2.5rem; }
 .detail-list { margin: 0; padding-left: 1.2rem; max-width: 70ch; }
 .detail-list li { padding: .8rem 0 .8rem .35rem; line-height: 1.55; border-bottom: 1px solid var(--line); }
 .concept-list { margin: 0; max-width: 76ch; }
