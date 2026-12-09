@@ -434,6 +434,20 @@ const content = {
           { gallery: [1, 2, 3].map(n => [`assets/trabajo-01-genius-loci-fotografia-0${n}.jpg`, `Fotografía ${n}`]) }
         ]]
       ]
+    },
+    {
+      id: "trabajo-03",
+      number: "03",
+      title: "Fotografía espacio proyecto de taller",
+      excerpt: "Ejercicio fotográfico para identificar claramente el poder (más especial) del espacio del trabajo del taller.",
+      sections: [
+        ["Objetivo", [
+          "Realizar ejercicio fotográfico donde se identifique claramente el poder (más especial) del ESPACIO del trabajo del taller."
+        ]],
+        ["Entregables", [
+          { list: ["1 fotografía."] }
+        ]]
+      ]
     }
   ]
 };
@@ -543,7 +557,7 @@ function exercises() {
 
 function finals() {
   return `<article class="page">${pageHead("03 / 04", "Trabajos finales", "Proyectos que reúnen el proceso completo: desde el planteamiento inicial y las decisiones de diseño hasta el resultado y la reflexión final.")}
-    <section class="finals">${content.trabajos.map(item => `<article class="project-card"><div class="project-image"><img src="${item.image}" alt="Imagen principal de ${item.title}" /></div><div class="project-copy"><div><span class="index-no">Proyecto ${item.number}${item.date ? ` · ${item.date}` : ""}</span><h2>${item.title}</h2>${item.theme ? `<p class="eyebrow">${item.theme}</p>` : ""}</div><div>${item.excerpt ? `<p>${item.excerpt}</p>` : ""}<a class="arrow-link" href="#/trabajos/${item.id}">Abrir proyecto ${arrow}</a></div></div></article>`).join("")}</section>
+    <section class="finals">${content.trabajos.map(item => `<article class="project-card"><div class="project-image">${item.image ? `<img src="${item.image}" alt="Imagen principal de ${item.title}" />` : `<div class="project-image-pending">Fotografía pendiente</div>`}</div><div class="project-copy"><div><span class="index-no">Proyecto ${item.number}${item.date ? ` · ${item.date}` : ""}</span><h2>${item.title}</h2>${item.theme ? `<p class="eyebrow">${item.theme}</p>` : ""}</div><div>${item.excerpt ? `<p>${item.excerpt}</p>` : ""}<a class="arrow-link" href="#/trabajos/${item.id}">Abrir proyecto ${arrow}</a></div></div></article>`).join("")}</section>
   </article>`;
 }
 
@@ -564,7 +578,7 @@ function detail(kind, id) {
   const item = collection?.find(entry => entry.id === id);
   if (!item) return notFound();
   const backLabel = { lecturas: "Lecturas", ejercicios: "Ejercicios de clase", trabajos: "Trabajos finales" }[kind];
-  const meta = item.author || item.theme || `Ejercicio ${item.number}`;
+  const meta = item.author || item.theme || `${kind === "trabajos" ? "Trabajo final" : "Ejercicio"} ${item.number}`;
   let labels;
   let sections;
 
@@ -618,7 +632,7 @@ function detail(kind, id) {
     sections = labels.map(label => `${placeholder(`Completa este apartado con tu contenido de “${label.toLowerCase()}”.`) }${label === "Proceso" ? `<div class="process-grid"><figure><img src="${ASSETS.studio}" alt="Espacio para una imagen del proceso"/><figcaption>[Pie de foto del proceso]</figcaption></figure><figure><div class="empty-card">+ Agrega otra fotografía, dibujo o composición</div><figcaption>[Pie de foto]</figcaption></figure></div>` : ""}`);
   }
 
-  return `<article class="page detail"><a class="back" href="#/${kind}">← Volver a ${backLabel}</a><header class="detail-head"><h1 class="detail-title">${item.title}</h1><div class="detail-meta"><span class="eyebrow">${meta}</span>${item.date ? `<p>${item.date}</p>` : ""}</div></header><div class="detail-hero${item.imageFit === "contain" ? " image-frame--complete" : ""}"><img src="${item.heroImage || item.image}" alt="Imagen principal de ${item.title}" /></div><div class="detail-body"><nav aria-label="Contenido de esta entrada">${labels.map((label, i) => `<a href="#section-${i}">${String(i+1).padStart(2,"0")} — ${label}</a>`).join("")}</nav><div>${labels.map((label, i) => `<section id="section-${i}" class="detail-section"><h2>${label}</h2>${sections[i]}</section>`).join("")}</div></div></article>`;
+  return `<article class="page detail"><a class="back" href="#/${kind}">← Volver a ${backLabel}</a><header class="detail-head"><h1 class="detail-title">${item.title}</h1><div class="detail-meta"><span class="eyebrow">${meta}</span>${item.date ? `<p>${item.date}</p>` : ""}</div></header>${(item.heroImage || item.image) ? `<div class="detail-hero${item.imageFit === "contain" ? " image-frame--complete" : ""}"><img src="${item.heroImage || item.image}" alt="Imagen principal de ${item.title}" /></div>` : ""}<div class="detail-body"><nav aria-label="Contenido de esta entrada">${labels.map((label, i) => `<a href="#section-${i}">${String(i+1).padStart(2,"0")} — ${label}</a>`).join("")}</nav><div>${labels.map((label, i) => `<section id="section-${i}" class="detail-section"><h2>${label}</h2>${sections[i]}</section>`).join("")}</div></div></article>`;
 }
 
 function notFound() {
