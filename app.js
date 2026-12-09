@@ -363,6 +363,7 @@ const content = {
     {
       id: "trabajo-01",
       number: "01",
+      date: "25/11/2026",
       title: "El Genius Loci (Espíritu del Lugar)",
       theme: "Jardín Botánico de la Universidad del Tolima",
       image: "assets/trabajo-01-genius-loci-4x3.jpg",
@@ -438,6 +439,7 @@ const content = {
     {
       id: "trabajo-02",
       number: "02",
+      date: "25/11/2026",
       title: "Habitar un Lugar-urbano",
       image: "assets/trabajo-02-4x3.jpg",
       heroImage: "assets/trabajo-02-16x9.jpg",
@@ -541,6 +543,7 @@ const content = {
     {
       id: "trabajo-03",
       number: "03",
+      date: "25/11/2026",
       title: "Fotografía espacio proyecto de taller",
       excerpt: "Ejercicio fotográfico para identificar claramente el poder (más especial) del espacio del trabajo del taller.",
       sections: [
