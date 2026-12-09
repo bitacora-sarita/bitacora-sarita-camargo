@@ -17,6 +17,8 @@ const ASSETS = {
   readingSixCard: "assets/lectura-06-casa-farnsworth-4x3.png",
   readingSixHero: "assets/lectura-06-casa-farnsworth-16x9.png",
   readingSixSupport: "assets/lectura-06-casa-farnsworth-apoyo.jpg",
+  readingSevenCard: "assets/lectura-07-pensar-con-las-manos-4x3.jpg",
+  readingSevenHero: "assets/lectura-07-pensar-con-las-manos-16x9.jpg",
   exerciseStructure: "assets/ejercicio-01-estructura.jpeg",
   exerciseDrawing: "assets/ejercicio-01-dibujo.jpeg",
   exerciseModel: "assets/ejercicio-01-maqueta.jpeg",
@@ -222,6 +224,32 @@ const content = {
         "Sin embargo, también permite comprender que la belleza y la funcionalidad deben trabajar juntas, porque una vivienda no solo debe ser contemplada, sino que debe ofrecer condiciones adecuadas para vivir. Considero que su mayor enseñanza es que no debemos copiar las formas de las grandes obras arquitectónicas, sino comprender sus ideas y aplicarlas de manera responsable en nuestros propios diseños."
       ],
       support: [[ASSETS.readingSixSupport, "Casa Farnsworth, de Ludwig Mies van der Rohe"]]
+    },
+    {
+      id: "lectura-07",
+      number: "07",
+      date: "25/11/2026",
+      title: "Pensar con las manos",
+      author: "Alberto Campo Baeza (2009)",
+      image: ASSETS.readingSevenCard,
+      heroImage: ASSETS.readingSevenHero,
+      excerpt: "La arquitectura comprendida a partir de la relación entre la construcción, la estructura y el entorno.",
+      information: "Según las lecturas, la arquitectura se comprende a partir de la relación entre la construcción, la estructura y el entorno. El autor explica cómo existen diferentes maneras de relacionar los edificios con la tierra, mediante lo estereotómico y lo tectónico. También destaca la importancia de los instrumentos de dibujo y las herramientas digitales como medios para comunicar y compartir las ideas arquitectónicas. Finalmente, presenta la obra de Manuel Sánchez Arcas, resaltando la sencillez de sus diseños, la relación entre estructura y espacio, la iluminación y la funcionalidad. En conjunto, estas ideas permiten entender que la arquitectura no consiste solamente en construir, sino en pensar cómo se organiza, se sostiene y se experimenta el espacio.",
+      ideas: [
+        "La arquitectura puede relacionarse con la tierra de dos maneras: mediante lo estereotómico, que se integra con ella, y lo tectónico, que se separa del suelo.",
+        "Los instrumentos de dibujo y las herramientas digitales permiten representar, comunicar y compartir los proyectos arquitectónicos.",
+        "La arquitectura debe tener una relación coherente entre la estructura, la construcción y el espacio.",
+        "La obra de Manuel Sánchez Arcas demuestra que la sencillez formal puede ir acompañada de calidad espacial, iluminación y funcionalidad."
+      ],
+      concepts: [
+        ["Estereotómico", "arquitectura que se relaciona con la tierra y parece surgir de ella."],
+        ["Tectónico", "arquitectura que se separa del suelo y expresa ligereza mediante su estructura."],
+        ["Estructura", "elementos que sostienen y dan estabilidad a una construcción."],
+        ["Instrumentos de dibujo", "herramientas que permiten representar y desarrollar las ideas arquitectónicas."],
+        ["Diafanidad", "cualidad de un espacio abierto, claro y visualmente fluido."],
+        ["Funcionalidad", "capacidad de un espacio para responder a las necesidades para las que fue diseñado."]
+      ],
+      interpretation: "Estas lecturas me permiten comprender que la arquitectura no depende únicamente de la apariencia de una construcción, sino también de cómo se relaciona con el suelo, cómo se sostiene y cómo se organiza el espacio. También entiendo que las herramientas de dibujo y los medios digitales son importantes para expresar nuestras ideas y comunicar los proyectos. Como estudiante de arquitectura, considero que es importante aprender a diseñar teniendo en cuenta tanto los aspectos técnicos y estructurales como la experiencia de las personas que utilizan los espacios."
     }
   ],
   ejercicios: [
