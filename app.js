@@ -436,6 +436,109 @@ const content = {
       ]
     },
     {
+      id: "trabajo-02",
+      number: "02",
+      title: "Habitar un Lugar-urbano",
+      image: "assets/trabajo-02-4x3.jpg",
+      heroImage: "assets/trabajo-02-16x9.jpg",
+      excerpt: "Observación directa de tres lugares de Girardot (un parque, una plaza y una calle) para reconocer cómo la arquitectura surge de la relación entre las personas, el espacio, la cultura y el ambiente.",
+      sections: [
+        ["Objetivo", [
+          "Reconocer y analizar cómo la arquitectura surge de la relación entre las personas, el espacio, el contexto cultural y las condiciones ambientales, mediante la observación directa de un lugar."
+        ]],
+        ["Lugar de estudio", [
+          "Cada estudiante deberá realizar una visita en un espacio de la ciudad (puede ser en el barrio):",
+          { list: ["Una plaza.", "Un parque.", "Una calle."] }
+        ]],
+        ["Entregable", [
+          { list: [
+            "3 dibujos realizados a mano por cada lugar observado.",
+            "Maqueta (escala libre, cada lugar).",
+            "1 párrafo (100 palabras)."
+          ] }
+        ]]
+      ],
+      subprojectsLabel: "Lugares observados",
+      subprojects: [
+        {
+          id: "parque-bolivar",
+          number: "1",
+          title: "Parque Simón Bolívar de Girardot",
+          theme: "Parte 1 · Un parque",
+          image: "assets/trabajo-02-parque-dibujo-01.jpg",
+          heroImage: "assets/trabajo-02-parque-16x9.jpg",
+          excerpt: "Un espacio público que reúne actividades de encuentro, circulación y comercio.",
+          sections: [
+            ["Lugar de estudio", ["Parque Bolívar, Girardot, Cundinamarca."]],
+            ["Observación del lugar", [
+          { qa: [
+            ["¿Cómo está organizado el espacio?", "El parque cuenta con una plazoleta amplia, una zona central circular, caminos peatonales, espacios abiertos, árboles y un espejo de agua con un pequeño puente. Está rodeado de calles y edificaciones."],
+            ["¿Qué actividades realizan las personas?", "Las personas caminan, descansan, conversan, se reúnen y utilizan el parque como lugar de paso. También se observa actividad comercial en sus alrededores, con vendedores y establecimientos."],
+            ["¿Cómo se relacionan las personas con el espacio?", "Las personas utilizan los caminos para desplazarse y las zonas abiertas para encontrarse y permanecer. Los árboles ofrecen espacios de sombra y el espejo de agua funciona como elemento de contemplación."],
+            ["¿Qué elementos naturales se encuentran?", "Se encuentran árboles de diferentes tamaños, vegetación abundante, zonas de sombra, cielo abierto y un espejo de agua."],
+            ["¿Qué elementos construidos predominan?", "Se observan caminos de ladrillo, plazoletas pavimentadas, un puente azul, monumentos, fuentes de agua, luminarias, bancas y edificaciones comerciales e institucionales alrededor."],
+            ["¿Qué condiciones ambientales se perciben?", "Es un espacio abierto que recibe bastante iluminación solar. Los árboles proporcionan sombra y ayudan a generar ambientes más frescos. También existe circulación de vehículos en las calles cercanas."],
+            ["¿Qué importancia tiene este lugar para la ciudad?", "Es un espacio de encuentro y recreación que permite la interacción de las personas, aporta vegetación al entorno urbano y conserva elementos representativos de la identidad de Girardot."]
+          ] }
+            ]],
+            ["Análisis escrito", ["El Parque Bolívar de Girardot es un espacio público que reúne actividades de encuentro, circulación y comercio. Su organización combina una plazoleta amplia, recorridos peatonales, zonas arboladas y un espejo de agua atravesado por un pequeño puente azul. También se observan monumentos, luminarias y edificaciones alrededor. Las personas caminan, conversan, descansan y transitan cerca de vendedores y vehículos. Los árboles proporcionan sombra, mientras las áreas pavimentadas reciben directamente el sol. La presencia de elementos naturales y construidos crea diferentes ambientes y permite que el parque funcione como lugar de reunión, descanso y conexión con la actividad urbana de la ciudad."]],
+            ["Dibujos a mano", [{ gallery: [1, 2, 3].map(n => [`assets/trabajo-02-parque-dibujo-0${n}.jpg`, `Dibujo ${n}`]) }]],
+            ["Fotografías", [{ gallery: [1, 2, 3, 4].map(n => [`assets/trabajo-02-parque-fotografia-0${n}.jpg`, `Fotografía ${n}`]) }]]
+          ]
+        },
+        {
+          id: "plaza-de-mercado",
+          number: "2",
+          title: "Plaza de Mercado de Girardot",
+          theme: "Parte 2 · Una plaza",
+          image: "assets/trabajo-02-mercado-fotografia-01.jpg",
+          heroImage: "assets/trabajo-02-mercado-fotografia-04.jpg",
+          excerpt: "Un espacio donde el comercio y la vida cotidiana se encuentran.",
+          sections: [
+            ["Lugar de estudio", ["Plaza de Mercado de Girardot, Cundinamarca."]],
+            ["Preguntas de observación y respuestas", [
+          { qa: [
+            ["¿Cómo está organizado el espacio?", "La plaza está rodeada de locales comerciales y edificios. En su interior y alrededores se encuentran puestos de venta, zonas de circulación peatonal y vehicular, además de espacios abiertos con árboles."],
+            ["¿Qué actividades realizan las personas?", "Las personas realizan actividades de compra y venta de alimentos, transporte de mercancías, atención de negocios, circulación y encuentro entre comerciantes y compradores."],
+            ["¿Cómo se relacionan las personas con el espacio?", "Las personas utilizan las calles, andenes y puestos comerciales para desarrollar sus actividades. Los vendedores ocupan espacios específicos para ofrecer sus productos, mientras los compradores recorren la plaza."],
+            ["¿Qué elementos naturales se encuentran?", "Se observan árboles de gran tamaño que proporcionan sombra, vegetación y espacios de descanso. También se aprovecha la iluminación y ventilación natural."],
+            ["¿Qué elementos construidos predominan?", "Predominan los edificios comerciales, locales, cubiertas, puestos de venta, vías pavimentadas, andenes y construcciones cercanas, como la iglesia."],
+            ["¿Qué condiciones ambientales se perciben?", "Es un espacio abierto, con bastante exposición al sol, movimiento constante de personas y vehículos. Los árboles ayudan a generar sombra, mientras que las cubiertas protegen algunos puestos del sol."],
+            ["¿Qué importancia tiene este lugar para la ciudad?", "Es un espacio importante para la economía y la vida cotidiana de Girardot, porque permite el comercio de alimentos, genera empleo y funciona como punto de encuentro para habitantes y visitantes."]
+          ] }
+            ]],
+            ["Análisis escrito", ["La Plaza de Mercado de Girardot es un espacio donde el comercio y la vida cotidiana se encuentran. Allí, vendedores y compradores desarrollan actividades que generan movimiento durante parte del día. Los puestos de frutas y verduras, las cubiertas y los edificios que rodean la plaza conforman su paisaje urbano. Las calles permiten el acceso de peatones y vehículos, mientras que los árboles cercanos ofrecen sombra y hacen más agradable el recorrido. Este lugar refleja la identidad comercial de Girardot y demuestra cómo la arquitectura, el espacio público y las actividades humanas se relacionan y dan sentido a la ciudad."]],
+            ["Fotografías", [{ gallery: [1, 2, 3, 4].map(n => [`assets/trabajo-02-mercado-fotografia-0${n}.jpg`, `Fotografía ${n}`]) }]]
+          ]
+        },
+        {
+          id: "glorieta-carrera-10",
+          number: "3",
+          title: "Monumento de la Carrera 10, Girardot",
+          theme: "Parte 3 · Una calle",
+          image: "assets/trabajo-02-glorieta-4x3.jpg",
+          heroImage: "assets/trabajo-02-glorieta-fotografia-01.jpg",
+          excerpt: "Una glorieta urbana organizada alrededor de una escultura de formas curvas y alargadas.",
+          sections: [
+            ["Lugar de estudio", ["Glorieta ubicada en la Carrera 10 con Calle 20, Girardot, Cundinamarca."]],
+            ["Preguntas de observación y respuestas", [
+          { qa: [
+            ["¿Cómo está organizado el espacio?", "El espacio está organizado alrededor de una glorieta circular que contiene una escultura de grandes formas curvas. La zona central está rodeada por vías vehiculares, andenes y establecimientos comerciales."],
+            ["¿Qué actividades realizan las personas?", "Las personas transitan por las calles y andenes, utilizan motocicletas y automóviles para desplazarse y realizan actividades comerciales en los establecimientos cercanos."],
+            ["¿Cómo se relacionan las personas con el espacio?", "Las personas utilizan el lugar principalmente como punto de circulación y conexión entre diferentes sectores de la ciudad. La glorieta organiza el tránsito y funciona como referencia visual para quienes pasan por allí."],
+            ["¿Qué elementos naturales se encuentran?", "Se observan árboles, arbustos, pequeñas zonas verdes y plantas ornamentales ubicadas alrededor y dentro de la glorieta. Estos elementos aportan vegetación y contraste con las superficies construidas."],
+            ["¿Qué elementos construidos predominan?", "Predominan la escultura central, las vías pavimentadas, los andenes, los edificios comerciales, las fachadas, las luminarias y los bordillos que delimitan la glorieta."],
+            ["¿Qué condiciones ambientales se perciben?", "Es un espacio abierto, con bastante iluminación natural y exposición directa al sol. La circulación constante de vehículos genera movimiento y ruido. La vegetación aporta algunas zonas de sombra."],
+            ["¿Qué importancia tiene este lugar para la ciudad?", "La glorieta funciona como un punto de referencia urbano y ayuda a organizar la circulación vehicular. Su escultura le proporciona identidad al sector y permite reconocer este lugar dentro del paisaje de Girardot."]
+          ] }
+            ]],
+            ["Análisis escrito", ["El espacio observado corresponde a una glorieta urbana de Girardot, organizada alrededor de una escultura de formas curvas y alargadas. La isla central contiene vegetación baja y está delimitada por un borde elevado. Las vías permiten el tránsito continuo de carros y motocicletas, mientras los andenes conectan los locales comerciales y edificios cercanos. Se observan personas desplazándose, vehículos circulando y actividad en los establecimientos. La escultura funciona como elemento de identidad y referencia visual. La amplitud del cielo y la exposición solar caracterizan el ambiente, con algunas plantas que aportan color y áreas verdes al conjunto urbano."]],
+            ["Fotografías", [{ gallery: [1, 2, 3].map(n => [`assets/trabajo-02-glorieta-fotografia-0${n}.jpg`, `Fotografía ${n}`]) }]]
+          ]
+        }
+      ]
+    },
+    {
       id: "trabajo-03",
       number: "03",
       title: "Fotografía espacio proyecto de taller",
@@ -465,6 +568,7 @@ let viewerTrigger = null;
 function enableImageViewer(section) {
   if (section === "inicio") return;
   app.querySelectorAll("img").forEach(photo => {
+    if (photo.closest("a")) return;
     const caption = photo.closest("figure")?.querySelector("figcaption")?.textContent.trim() || photo.alt || "Imagen";
     const button = document.createElement("button");
     button.type = "button";
@@ -569,15 +673,24 @@ function about() {
 function renderBlock(block) {
   if (typeof block === "string") return `<p>${block}</p>`;
   if (block.list) return `${block.title ? `<h3 class="detail-subtitle">${block.title}</h3>` : ""}<ul class="detail-list">${block.list.map(entry => `<li>${entry}</li>`).join("")}</ul>`;
+  if (block.qa) return `<dl class="concept-list">${block.qa.map(([question, answer]) => `<div><dt>${question}</dt><dd>${answer}</dd></div>`).join("")}</dl>`;
   if (block.gallery) return `<div class="process-grid process-grid--gallery">${block.gallery.map(([image, caption]) => `<figure><img src="${image}" alt="${caption}"/><figcaption>${caption}</figcaption></figure>`).join("")}</div>`;
   return "";
 }
 
-function detail(kind, id) {
+function detail(kind, id, subId) {
   const collection = content[kind];
-  const item = collection?.find(entry => entry.id === id);
+  let item = collection?.find(entry => entry.id === id);
   if (!item) return notFound();
-  const backLabel = { lecturas: "Lecturas", ejercicios: "Ejercicios de clase", trabajos: "Trabajos finales" }[kind];
+  // Un trabajo puede tener subtrabajos: #/trabajos/<trabajo>/<subtrabajo>
+  let parent = null;
+  if (subId) {
+    parent = item;
+    item = (parent.subprojects || []).find(sub => sub.id === subId);
+    if (!item) return notFound();
+  }
+  const backLabel = parent ? parent.title : { lecturas: "Lecturas", ejercicios: "Ejercicios de clase", trabajos: "Trabajos finales" }[kind];
+  const backHref = parent ? `#/${kind}/${parent.id}` : `#/${kind}`;
   const meta = item.author || item.theme || `${kind === "trabajos" ? "Trabajo final" : "Ejercicio"} ${item.number}`;
   let labels;
   let sections;
@@ -619,6 +732,10 @@ function detail(kind, id) {
         sections.push(`<div class="detail-copy">${paragraphs.map(renderBlock).join("")}</div>`);
       });
     }
+    if (item.subprojects && !parent) {
+      labels.push(item.subprojectsLabel || "Partes del trabajo");
+      sections.push(`<div class="sub-grid">${item.subprojects.map(sub => `<a class="sub-card" href="#/${kind}/${item.id}/${sub.id}"><div class="sub-image"><img src="${sub.image}" alt="Imagen de ${sub.title}" /></div><span class="eyebrow">${sub.theme}</span><h3>${sub.title}</h3><p>${sub.excerpt}</p><span class="text-link">Ver parte ${sub.number} →</span></a>`).join("")}</div>`);
+    }
     if (item.video) {
       labels.push(item.videoLabel || "Evidencias");
       sections.push(`<figure class="video-figure"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/${item.video.id}" title="${item.video.title}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>${item.video.title} · ${item.video.source} · <a href="https://youtu.be/${item.video.id}" target="_blank" rel="noopener">Ver en YouTube</a></figcaption></figure>`);
@@ -632,7 +749,7 @@ function detail(kind, id) {
     sections = labels.map(label => `${placeholder(`Completa este apartado con tu contenido de “${label.toLowerCase()}”.`) }${label === "Proceso" ? `<div class="process-grid"><figure><img src="${ASSETS.studio}" alt="Espacio para una imagen del proceso"/><figcaption>[Pie de foto del proceso]</figcaption></figure><figure><div class="empty-card">+ Agrega otra fotografía, dibujo o composición</div><figcaption>[Pie de foto]</figcaption></figure></div>` : ""}`);
   }
 
-  return `<article class="page detail"><a class="back" href="#/${kind}">← Volver a ${backLabel}</a><header class="detail-head"><h1 class="detail-title">${item.title}</h1><div class="detail-meta"><span class="eyebrow">${meta}</span>${item.date ? `<p>${item.date}</p>` : ""}</div></header>${(item.heroImage || item.image) ? `<div class="detail-hero${item.imageFit === "contain" ? " image-frame--complete" : ""}"><img src="${item.heroImage || item.image}" alt="Imagen principal de ${item.title}" /></div>` : ""}<div class="detail-body"><nav aria-label="Contenido de esta entrada">${labels.map((label, i) => `<a href="#section-${i}">${String(i+1).padStart(2,"0")} — ${label}</a>`).join("")}</nav><div>${labels.map((label, i) => `<section id="section-${i}" class="detail-section"><h2>${label}</h2>${sections[i]}</section>`).join("")}</div></div></article>`;
+  return `<article class="page detail"><a class="back" href="${backHref}">← Volver a ${backLabel}</a><header class="detail-head"><h1 class="detail-title">${item.title}</h1><div class="detail-meta"><span class="eyebrow">${meta}</span>${item.date ? `<p>${item.date}</p>` : ""}</div></header>${(item.heroImage || item.image) ? `<div class="detail-hero${item.imageFit === "contain" ? " image-frame--complete" : ""}"><img src="${item.heroImage || item.image}" alt="Imagen principal de ${item.title}" /></div>` : ""}<div class="detail-body"><nav aria-label="Contenido de esta entrada">${labels.map((label, i) => `<a href="#section-${i}">${String(i+1).padStart(2,"0")} — ${label}</a>`).join("")}</nav><div>${labels.map((label, i) => `<section id="section-${i}" class="detail-section"><h2>${label}</h2>${sections[i]}</section>`).join("")}</div></div></article>`;
 }
 
 function notFound() {
@@ -645,7 +762,7 @@ function render() {
   const section = route[0] || "inicio";
   const id = route[1];
   const pages = { inicio: home, lecturas: readings, ejercicios: exercises, trabajos: finals, "sobre-mi": about };
-  app.innerHTML = id ? detail(section, id) : (pages[section] || notFound)();
+  app.innerHTML = id ? detail(section, id, route[2]) : (pages[section] || notFound)();
   enableImageViewer(section);
   document.querySelectorAll(".main-nav a").forEach(link => link.classList.toggle("active", link.getAttribute("href") === `#/${section}`));
   window.scrollTo({ top: 0, behavior: "instant" });

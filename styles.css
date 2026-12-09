@@ -139,6 +139,17 @@ body.image-viewer-open { overflow: hidden; }
 .detail-subtitle { margin: 0 0 .25rem; font-size: .78rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
 .detail-copy .process-grid { margin-top: 0; }
 .detail-copy > * + .detail-subtitle { margin-top: 2.5rem; }
+.sub-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.sub-card { display: flex; flex-direction: column; gap: .75rem; padding: 1rem; border: 1px solid var(--line); transition: background .3s; }
+.sub-card:hover { background: var(--white); }
+.sub-image { aspect-ratio: 4 / 3; overflow: hidden; background: var(--paper-2); }
+.sub-image img { transition: transform .65s ease; }
+.sub-card:hover .sub-image img { transform: scale(1.035); }
+.sub-card h3 { margin: 0; font: 400 clamp(1.5rem, 2vw, 1.9rem)/1.02 var(--serif); }
+.sub-card p { margin: 0; color: var(--muted); font-size: .9rem; line-height: 1.5; }
+.sub-card .text-link { margin-top: auto; padding-top: .5rem; }
+@media (max-width: 980px) { .sub-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 680px) { .sub-grid { grid-template-columns: 1fr; } }
 .detail-list { margin: 0; padding-left: 1.2rem; max-width: 70ch; }
 .detail-list li { padding: .8rem 0 .8rem .35rem; line-height: 1.55; border-bottom: 1px solid var(--line); }
 .concept-list { margin: 0; max-width: 76ch; }
