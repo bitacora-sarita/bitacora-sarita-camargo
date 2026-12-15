@@ -485,6 +485,7 @@ const content = {
             ]],
             ["Análisis escrito", ["El Parque Bolívar de Girardot es un espacio público que reúne actividades de encuentro, circulación y comercio. Su organización combina una plazoleta amplia, recorridos peatonales, zonas arboladas y un espejo de agua atravesado por un pequeño puente azul. También se observan monumentos, luminarias y edificaciones alrededor. Las personas caminan, conversan, descansan y transitan cerca de vendedores y vehículos. Los árboles proporcionan sombra, mientras las áreas pavimentadas reciben directamente el sol. La presencia de elementos naturales y construidos crea diferentes ambientes y permite que el parque funcione como lugar de reunión, descanso y conexión con la actividad urbana de la ciudad."]],
             ["Dibujos a mano", [{ gallery: [1, 2, 3].map(n => [`assets/trabajo-02-parque-dibujo-0${n}.jpg`, `Dibujo ${n}`]) }]],
+            ["Maqueta", [{ gallery: [1, 2].map(n => [`assets/trabajo-02-parque-maqueta-0${n}.jpg`, `Maqueta ${n}`]) }]],
             ["Fotografías", [{ gallery: [1, 2, 3, 4].map(n => [`assets/trabajo-02-parque-fotografia-0${n}.jpg`, `Fotografía ${n}`]) }]]
           ]
         },
@@ -510,6 +511,8 @@ const content = {
           ] }
             ]],
             ["Análisis escrito", ["La Plaza de Mercado de Girardot es un espacio donde el comercio y la vida cotidiana se encuentran. Allí, vendedores y compradores desarrollan actividades que generan movimiento durante parte del día. Los puestos de frutas y verduras, las cubiertas y los edificios que rodean la plaza conforman su paisaje urbano. Las calles permiten el acceso de peatones y vehículos, mientras que los árboles cercanos ofrecen sombra y hacen más agradable el recorrido. Este lugar refleja la identidad comercial de Girardot y demuestra cómo la arquitectura, el espacio público y las actividades humanas se relacionan y dan sentido a la ciudad."]],
+            ["Dibujos a mano", [{ gallery: [1, 2, 3].map(n => [`assets/trabajo-02-mercado-dibujo-0${n}.jpg`, `Dibujo ${n}`]) }]],
+            ["Maqueta", [{ gallery: [1, 2].map(n => [`assets/trabajo-02-mercado-maqueta-0${n}.jpg`, `Maqueta ${n}`]) }]],
             ["Fotografías", [{ gallery: [1, 2, 3, 4].map(n => [`assets/trabajo-02-mercado-fotografia-0${n}.jpg`, `Fotografía ${n}`]) }]]
           ]
         },
@@ -535,6 +538,8 @@ const content = {
           ] }
             ]],
             ["Análisis escrito", ["El espacio observado corresponde a una glorieta urbana de Girardot, organizada alrededor de una escultura de formas curvas y alargadas. La isla central contiene vegetación baja y está delimitada por un borde elevado. Las vías permiten el tránsito continuo de carros y motocicletas, mientras los andenes conectan los locales comerciales y edificios cercanos. Se observan personas desplazándose, vehículos circulando y actividad en los establecimientos. La escultura funciona como elemento de identidad y referencia visual. La amplitud del cielo y la exposición solar caracterizan el ambiente, con algunas plantas que aportan color y áreas verdes al conjunto urbano."]],
+            ["Dibujos a mano", [{ gallery: [1, 2, 3].map(n => [`assets/trabajo-02-glorieta-dibujo-0${n}.jpg`, `Dibujo ${n}`]) }]],
+            ["Maqueta", [{ gallery: [1, 2].map(n => [`assets/trabajo-02-glorieta-maqueta-0${n}.jpg`, `Maqueta ${n}`]) }]],
             ["Fotografías", [{ gallery: [1, 2, 3].map(n => [`assets/trabajo-02-glorieta-fotografia-0${n}.jpg`, `Fotografía ${n}`]) }]]
           ]
         }
