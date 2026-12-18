@@ -550,6 +550,8 @@ const content = {
       number: "03",
       date: "25/11/2026",
       title: "Fotografía espacio proyecto de taller",
+      image: "assets/trabajo-03-maqueta-taller.jpg",
+      heroImage: "assets/trabajo-03-maqueta-taller-16x9.jpg",
       excerpt: "Ejercicio fotográfico para identificar claramente el poder (más especial) del espacio del trabajo del taller.",
       sections: [
         ["Objetivo", [
@@ -557,6 +559,9 @@ const content = {
         ]],
         ["Entregables", [
           { list: ["1 fotografía."] }
+        ]],
+        ["Fotografía", [
+          { gallery: [["assets/trabajo-03-maqueta-taller.jpg", "Maqueta del proyecto de taller"]] }
         ]]
       ]
     }
